@@ -17,7 +17,8 @@ on — decisions, not machinery:
    approver.
 3. **Forms + the net-new line** (FSD-SD-1…4): where their form copies will live; their
    net-new effort threshold (about 10 person-days is the suggested default — anchor,
-   don't dictate); local T-shirt anchors if approval routes on cost.
+   don't dictate); their 1–5 sizing anchors (keep the defaults or tune them), and cost bands
+   for CAPEX and OPEX, lined up with approval limits if approval routes on cost.
 4. **The SAC baseline** (FSD-GV-7) — the heart of the session. Walk the baseline table in
    *reference/FitSD — Service Acceptance Criteria* row by row and make them commit to
    *their* numbers: availability target, backup-test cadence, patch timescales, the

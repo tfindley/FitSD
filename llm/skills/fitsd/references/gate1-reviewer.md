@@ -15,13 +15,14 @@ Walk these, citing the form section for every flag:
    quiet outs matter.)
 3. **The case** — driver stated; for risk/compliance cases, the cited obligation or risk
    record actually exists and says what the form claims. Value lenses scored but not
-   miscast as arithmetic.
+   miscast as arithmetic. Where an Idea Brief came first, a big swing
+   from its preliminary scores is worth one question: what changed?
 4. **Options honesty** — are there real alternatives, or one option wearing three hats?
    Is a do-nothing/do-less shape represented by the §4 impact statement?
 5. **§6 per dependency** — every new technology, tool or third-party dependency has its
    own due-diligence table, exit path included. The quiet/free dependencies are the ones
    to hunt.
-6. **Effort plausibility** — T-shirts against the team's anchors; note if an OPEX letter
+6. **Effort plausibility** — scores against the team's anchors; note if an OPEX score
    conveniently ducks under an approval threshold.
 7. **Interim containment** — if the case is risk-driven with a live deadline, what holds
    the line while gates, design and build run? Suggest a condition if nothing does.

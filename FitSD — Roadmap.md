@@ -7,7 +7,7 @@ type: explanatory (non-normative)
 version: 0.4
 status: living
 owner: "Tristan Findley"
-date: 2026-09-18
+date: 2026-12-07
 tags: [fitsd, roadmap, plan]
 ---
 
@@ -33,12 +33,13 @@ tags: [fitsd, roadmap, plan]
 
 **v0.4: in progress (this branch).** The headline deliverable is still the **worked example**: a project FitSD can tell in full, run through Idea Brief, both gates and Service Acceptance (real private runs stay private — FitSD carries no organisation's fingerprints, and that includes its examples). It is the single highest-value missing piece: the Adoption doc (§8) argues a messy, real worked example persuades better than any amount of spec, and it's the only honest source for SAC sample values (see `BACKLOG`).
 
-**The forms settle first.** The ordering rule is the one the Idea Brief established: an example drafted on a form that then changes is stale on arrival, so everything that touches a form lands before a word of the example is written. Four things ride ahead of it.
+**The forms settle first.** The ordering rule is the one the Idea Brief established: an example drafted on a form that then changes is stale on arrival, so everything that touches a form lands before a word of the example is written. Five things ride ahead of it.
 
 - **The front door got its final shape** ([#15](https://github.com/tfindley/FitSD/issues/15), landed). The Idea Brief rebuilt around how things are, what's wrong with that, what it risks, the questions it raises and what "done" would look like, so a brief doubles as a pitch to a review forum.
 - **The FitSM relationship is corrected and reframed** ([#18](https://github.com/tfindley/FitSD/issues/18)). FitSD claimed FitSM had no intake or design step; it has both as requirements (PR1.2, PR1.3) and acceptance testing besides (PR13.4) — it just ships no process for them. The general-requirement range was wrong too (GR1–GR7, not GR9), because §2 was mapped from secondary sources. Both fixed, and the pitch is stronger honest: FitSM requires the flow and leaves you to build it; FitSD builds it.
 - **FitSD says which of its two products you're adopting** ([#19](https://github.com/tfindley/FitSD/issues/19), [#21](https://github.com/tfindley/FitSD/issues/21), [#22](https://github.com/tfindley/FitSD/issues/22)). It reads as a lighter *alternative* to FitSM when it was meant to be a *companion* to one. Now stated: a Solution Development process, plus the thin spine it needs when nothing else is there. No second conformance route was added — *Charter* §7 already allows an implementation profile to cite another framework's requirements, so a **companion profile** is just that, worked through for FitSM.
 - **Every acceptance criterion is now *addressed*, and one proves the thing works** ([#20](https://github.com/tfindley/FitSD/issues/20)). A third route, *met by approved alternative*, for services that can't meet a criterion the standard way — the backup platform that can't restore-test itself. And a new criterion, **Validation & test**: the Definition of Done proved a service was operable and never that it did what was asked. Both are normative; both change the forms, which is why they ride here rather than after.
+- **One sizing scale, from the first page.** The Idea Brief takes a preliminary 1–5 score for urgency, impact and effort, so a review forum can rank a queue of briefs before any of them reaches Gate 1, and Gate 1 moves onto the same scale: value lenses from 1–3, effort from S / M / L. It changes two forms, so it rides here too.
 
 Evidence still outranks structure — that principle holds, and it's why the example remains the deliverable rather than one more reference document. What changed is the recognition that structure touching the forms has to land *before* the evidence is written, not after.
 

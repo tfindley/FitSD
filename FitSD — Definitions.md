@@ -7,7 +7,7 @@ type: reference (non-normative)
 version: 0.4
 status: living
 owner: "Tristan Findley"
-date: 2026-10-21
+date: 2026-12-07
 tags: [fitsd, definitions, glossary]
 ---
 
@@ -29,13 +29,15 @@ tags: [fitsd, definitions, glossary]
 
 **Business case.** FitSD produces no separate business-case document. The **Gate 1 Outline Proposal *is* the business case**: the driver, the cost of doing nothing, the options, the effort and the decision, in the language leadership funds work in. The Idea Brief frames the need; Gate 1 makes the fundable case; Gate 2 firms up cost, effort and timeline. Kept at the right weight: a fundable proposal, not an enterprise appraisal (Principle 2: every artefact earns its place).
 
-**Idea Brief.** The optional one-page intake (FSD-FRM-00) raised before Gate 1 to decide whether an idea is worth a proper look. It sets out how things are, what's wrong with that and what it risks, the questions raised and their answers, and what "done" would look like (the *SCQA* shape, worded FitSD's way). Carries forward into Gate 1; it designs nothing.
+**Idea Brief.** The optional one-page intake (FSD-FRM-00) raised before Gate 1 to decide whether an idea is worth a proper look. It sets out how things are, what's wrong with that and what it risks, the questions raised and their answers, and what "done" would look like (the *SCQA* shape, worded FitSD's way), then takes a first guess at its size on the *sizing scale*. Carries forward into Gate 1; it designs nothing.
 
 **Implementation profile.** A team's local version of FitSD: their actual documents and tools, mapped to the requirements.
 
 **Net-new.** Work that meets the intake test (a new service or capability, new infrastructure, material effort or ongoing cost). The line that separates Solution Development work from routine change.
 
 **Primary driver.** Why a piece of work is proposed: value, compliance, or risk reduction. For compliance- and risk-driven work, the case rests on impact and the obligation, not on the value score.
+
+**Sizing scale (1–5).** FitSD's one scale for rough scores, where 5 is the most. The Idea Brief takes a preliminary score for urgency, impact and effort, so the demand register can be ranked; Gate 1 scores afresh, splitting impact into its four value lenses and effort into people, CAPEX and OPEX, and scoring urgency again. Default guides are in the Idea Brief (FSD-FRM-00 §4), with effort as bands of people-time; tune them, and set cost bands for Gate 1's CAPEX and OPEX, in your implementation profile. Read the scores together, never summed: effort runs the other way.
 
 **Proof of Concept (PoC).** A small, time-boxed experiment to settle genuine feasibility doubt. Identified at Gate 1; done before Gate 2 if needed.
 
@@ -121,7 +123,7 @@ tags: [fitsd, definitions, glossary]
 
 **SOP.** Standard Operating Procedure: a documented, repeatable procedure for operating or maintaining a service. A service's runbook and recovery procedure are its core SOPs; any further standing procedures the service needs (flagged at Gate 2 §4) join them, wherever they physically live. All are required under the Documentation criterion and accepted by operators under Supportability/handover at Service Acceptance.
 
-**T-shirt sizing.** Rough estimation in sizes — S, M, L — rather than precise numbers, used when detail isn't known yet.
+**T-shirt sizing.** Rough estimation in sizes rather than precise numbers, used when detail isn't known yet. FitSD numbers its sizes 1–5: see *Sizing scale (1–5)*.
 
 **Theory of Constraints (ToC).** The idea that a system moves at the speed of its bottleneck, so find it, protect it, and don't overload it. From Goldratt's *The Goal*.
 

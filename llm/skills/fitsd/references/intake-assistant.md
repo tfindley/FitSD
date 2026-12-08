@@ -33,8 +33,14 @@ later.
 Then **the outcome**: the headline outcome sought, and a first cut at what's in and out of
 scope. Reference the standing SAC baseline if one is ratified; if not, record *none
 ratified yet* and carry on, since it's needed by Gate 2 rather than now. Capture any
-project-specific emphasis. Recommendation: take to Gate 1 / hold / drop, theirs to make
-and yours to sharpen.
+project-specific emphasis.
+
+Then **preliminary sizing**: urgency, impact and effort, each 1–5 against the form's
+anchors (or the team's own). Ask for their score and the reason behind it; push back on
+everything being a 5, and never score it for them. These rank the queue; Gate 1 scores
+afresh.
+
+Recommendation: take to Gate 1 / hold / drop, theirs to make and yours to sharpen.
 
 ## Gate 1 (the business case)
 
@@ -51,7 +57,9 @@ a guess; mark estimates "est.". Specifically:
   going load-bearing is the classic silent failure.
 - **§7 PoC**: if feasibility is genuinely in doubt, scope a bounded experiment (objective,
   success criteria, cost, duration) rather than arguing confidence.
-- Effort as T-shirts with notes; impact of doing nothing; why now; when the case expires.
+- Effort sized 1–5 per category with notes; impact of doing nothing; why now and its
+  urgency score; when the case expires. The brief's preliminary scores are a starting
+  point: score again, don't copy.
 
 Leave the sign-off block empty, status *Submitted*, and the draft labelled as
 LLM-assisted. Tell the submitter honestly what to expect: writing a good Gate 1 costs

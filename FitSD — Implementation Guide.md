@@ -8,7 +8,7 @@ version: 0.4
 type: implementation guide (non-normative)
 status: draft
 owner: "Tristan Findley"
-date: 2026-10-21
+date: 2026-12-07
 tags: [fitsd, implementation, adoption, guide, standup, non-normative]
 ---
 
@@ -33,7 +33,7 @@ Write down which services are under management: what's in, what's out. A line, n
 Every service gets **one** accountable owner (roles may be shared; accountability isn't). Name who signs off gates and acceptance: the **Approver** — and write down your **escalation line**: the spend, data-classification or impact level above which approval moves up (e.g. "the manager by default; the CTO above £10k/yr, for a new data classification, or for company-wide impact"). Name the **alternate approver** for work the default Approver builds (the "one line uncrossed" below). On a small team these collapse onto a couple of people; see *Roles on a small team* below.
 
 ### 3. Adopt the four forms — *FSD-SD-1…4*
-Take the blank templates from `capabilities/solution-development/`: **Idea Brief** (FSD-FRM-00), **Gate 1** (FSD-FRM-01), **Gate 2** (FSD-FRM-02), and the **Service Acceptance Record** (FSD-FRM-03). Put copies where your team works. Set your **net-new effort line** at the same time — the estimated-effort threshold above which work counts as net-new and comes through the gates (`FSD-PRO §1`; about 10 person-days is a sensible default) — and, if approval routes on cost (step 2), anchor the Gate 1 T-shirt sizes to rough local ranges so a size can't dodge the routing.
+Take the blank templates from `capabilities/solution-development/`: **Idea Brief** (FSD-FRM-00), **Gate 1** (FSD-FRM-01), **Gate 2** (FSD-FRM-02), and the **Service Acceptance Record** (FSD-FRM-03). Put copies where your team works. Set your **net-new effort line** at the same time — the estimated-effort threshold above which work counts as net-new and comes through the gates (`FSD-PRO §1`; about 10 person-days is a sensible default) — and agree your **sizing anchors**: the 1–5 scale for urgency, impact and effort (the defaults are in FSD-FRM-00 §4; keep them or tune them), and set cost bands for Gate 1's CAPEX and OPEX. If approval routes on cost (step 2), line those bands up with your approval limits so a score always tells you who approves.
 
 ### 4. Ratify your SAC baseline — *FSD-GV-7*
 This is the step teams skip and regret. The Service Acceptance Criteria are fixed *categories* but **your** *thresholds*: your availability target, your backup-test cadence, your continuity rule, what you count as a reportable incident. Open *FitSD — Service Acceptance Criteria*, fill the baseline template with your own values, and have the accountable owner **ratify** it — where the team sits inside a larger organisation, ratification sits *above* the person who wrote the baseline, so "ratified" adds something over "written". Now every solution inherits one known bar instead of rediscovering it at go-live. Do it before your first Gate 2 is approved. A design needs a bar to be designed to; raising an idea and making the Gate 1 case don't wait for one. If you ran the Quickstart first, start from the draft rows you wrote at its Gate 2. With the baseline ratified, net-new work comes through this door from now on.

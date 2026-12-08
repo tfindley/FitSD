@@ -7,7 +7,7 @@ type: explanatory (non-normative)
 version: 0.4
 status: draft
 owner: "Tristan Findley"
-date: 2026-09-18
+date: 2026-12-07
 tags: [fitsd, quickstart, getting-started]
 ---
 
@@ -27,11 +27,11 @@ The shape: **two gates** (*is this worth doing?* at Gate 1, *is it ready to buil
 
 ## 1. Write the Idea Brief — half a day, tops
 
-One page (there's a template, FSD-FRM-00): how things are, what's wrong with that and what it risks, the questions it raises, and what "done" would look like, with a first cut at scope. Don't design anything yet; you're just getting enough on paper to decide whether it's worth a proper look. (A public worked example, run end to end, is in the works.)
+One page (there's a template, FSD-FRM-00): how things are, what's wrong with that and what it risks, the questions it raises, and what "done" would look like, with a first cut at scope. Then a rough 1–5 for urgency, impact and effort, so it can be ranked against whatever else is waiting. Don't design anything yet; you're just getting enough on paper to decide whether it's worth a proper look. (A public worked example, run end to end, is in the works.)
 
 ## 2. Take it to Gate 1 — half a day to write, one ~30-minute conversation
 
-Fill the Gate 1 form: the driver, a rough value/risk read, T-shirt effort, the options you can see, and the decision you're asking for. Put it in front of whoever says yes or no. They proceed, park, or reject. That decision, made on a page instead of in a corridor, is the first thing FitSD buys you.
+Fill the Gate 1 form: the driver, a rough value/risk read, effort sized 1–5, the options you can see, and the decision you're asking for. Put it in front of whoever says yes or no. They proceed, park, or reject. That decision, made on a page instead of in a corridor, is the first thing FitSD buys you.
 
 ## 3. Design it at Gate 2 — half a day to a few days, once Gate 1 says go
 

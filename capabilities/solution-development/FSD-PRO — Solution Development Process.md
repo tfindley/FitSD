@@ -18,7 +18,7 @@ satisfies:
   - FSD-SD-6
   - FSD-SD-7
 review_cycle: Annual, or on material change to how the team takes on new work
-date: 2026-10-21
+date: 2026-12-07
 tags:
   - fitsd
   - solution-development
@@ -73,7 +73,7 @@ Accountability does **not** transfer with the request. A solution that proceeds 
 
 **Service Acceptance Criteria (SAC).** The standard Definition of Done for any solution delivered through this process: the operational outputs that must exist alongside the product itself. The categories are defined, and an organisation's standing baseline is ratified, in *FitSD — Service Acceptance Criteria*; they are proven at §7.
 
-**Idea Brief.** The optional one-page intake (FSD-FRM-00) raised before Gate 1 to decide whether an idea is worth a proper look. It sets out how things are, what's wrong with that and what it risks, the questions raised and their answers, with every answer stated as an outcome. It carries forward into Gate 1 and designs nothing.
+**Idea Brief.** The optional one-page intake (FSD-FRM-00) raised before Gate 1 to decide whether an idea is worth a proper look. It sets out how things are, what's wrong with that and what it risks, the questions raised and their answers, with every answer stated as an outcome, then a preliminary 1–5 score for urgency, impact and effort so the queue can be ranked. It carries forward into Gate 1 and designs nothing.
 
 **Net-new.** Work meeting any of the in-scope triggers in §1; the test that distinguishes Solution Development work from a routine change.
 
@@ -122,14 +122,14 @@ The lifecycle runs **Idea Brief** (FSD-FRM-00) → Gate 1 → optional PoC → G
 **What is captured** (on FSD-FRM-01, carried forward from the Idea Brief where one was raised):
 
 - the idea, the customer or business need, and the benefits;
-- the **primary driver** (value, compliance, or risk reduction), with a light value score across four plain lenses (growth, retention, efficiency, risk/compliance) — compliance- and risk-driven work is justified by impact and the cited obligation, not the value scores;
-- a T-shirt estimate of effort;
-- the impact of doing nothing, why now, and when the case expires;
+- the **primary driver** (value, compliance, or risk reduction), with a light 1–5 value score across four plain lenses (growth, retention, efficiency, risk/compliance) — compliance- and risk-driven work is justified by impact and the cited obligation, not the value scores;
+- a rough 1–5 size of effort, for people, CAPEX and OPEX;
+- the impact of doing nothing, why now (with a 1–5 urgency score), and when the case expires;
 - the feasible delivery options;
 - where a vendor or product is involved, its licensing and upgrade path, the new-technology due diligence;
 - where feasibility is still in doubt, an optional Proof of Concept: its objective, success criteria, method, cost and duration.
 
-**Deciding.** The Approver decides with the demand / pipeline register in view: "worth doing?" includes "worth doing *ahead of what*?". Sign-off also confirms the Solution Owner, and commits **design (and any PoC) effort only** — build and run costs are committed at Gate 2.
+**Deciding.** The Approver decides with the demand / pipeline register in view: "worth doing?" includes "worth doing *ahead of what*?". Before Gate 1, the Idea Briefs' preliminary scores are what ranks that register; Gate 1 scores afresh, on the same 1–5 scale. Sign-off also confirms the Solution Owner, and commits **design (and any PoC) effort only** — build and run costs are committed at Gate 2.
 
 **Outcomes:**
 
